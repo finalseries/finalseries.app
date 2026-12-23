@@ -33,14 +33,15 @@ release, build it again so that it shows the new version:
 gh workflow run deploy.yml -R finalseries/finalseries.app
 ```
 
-DNS for `finalseries.app`, at Porkbun:
+The domain is registered at Porkbun and its DNS is at Cloudflare. Every record below is **DNS only** (grey cloud): with
+the proxy on, GitHub can't issue or renew the certificate.
 
-| Type | Host | Answer |
+| Type | Name | Content |
 | --- | --- | --- |
-| A | (empty) | `185.199.108.153` |
-| A | (empty) | `185.199.109.153` |
-| A | (empty) | `185.199.110.153` |
-| A | (empty) | `185.199.111.153` |
+| A | `@` | `185.199.108.153` |
+| A | `@` | `185.199.109.153` |
+| A | `@` | `185.199.110.153` |
+| A | `@` | `185.199.111.153` |
 | CNAME | `www` | `finalseries.github.io` |
 
 Browsers open `.app` addresses over HTTPS only, so keep **Enforce HTTPS** on in Settings → Pages.
