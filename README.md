@@ -41,15 +41,9 @@ release, build it again so that it shows the new version:
 gh workflow run deploy.yml -R finalseries/finalseries.app
 ```
 
-The domain is registered at Porkbun and its DNS is at Cloudflare. Every record below is **DNS only** (grey cloud): with
-the proxy on, GitHub can't issue or renew the certificate.
+The domain is registered at Porkbun and its DNS is at Cloudflare. `@` and `www` point at GitHub Pages with the proxy **on**
+(orange cloud), so visitors get Cloudflare's certificate, and Cloudflare sends HTTP to HTTPS and `www` to the root.
 
-| Type | Name | Content |
-| --- | --- | --- |
-| A | `@` | `185.199.108.153` |
-| A | `@` | `185.199.109.153` |
-| A | `@` | `185.199.110.153` |
-| A | `@` | `185.199.111.153` |
-| CNAME | `www` | `finalseries.github.io` |
-
-Browsers open `.app` addresses over HTTPS only, so keep **Enforce HTTPS** on in Settings → Pages.
+- Keep the SSL/TLS mode at **Full**. GitHub can't issue a certificate for a proxied domain, so Full (strict) is likely to
+  fail, and Flexible leaves the way to GitHub unencrypted.
+- **Enforce HTTPS** in Settings → Pages stays off: it needs GitHub's own certificate.
