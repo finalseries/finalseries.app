@@ -1,7 +1,15 @@
-# FinalTools website
+# finalseries.app
 
-The site for [FinalTools](https://github.com/finalseries/FinalTools), at `finalseries.app`. Next.js (static export),
-shadcn/ui and Motion.
+The website of the FinalSeries projects. Next.js (static export), shadcn/ui and Motion.
+
+| Address | Page |
+| --- | --- |
+| `/finaltools/`, `/finaltools/zh-tw/`, `/finaltools/zh-cn/` | [FinalTools](https://github.com/finalseries/FinalTools) |
+| `/` | Goes to `/finaltools/` until there is a home page |
+| `/zh-tw/`, `/zh-cn/` | Old addresses, go to the pages under `/finaltools/` |
+
+Another project gets its own folder next to `finaltools`. Only its web page belongs here; its code stays in its own
+repository.
 
 ```sh
 pnpm install
@@ -16,12 +24,12 @@ pnpm build   # writes the finished site to out/
 | Words, in English, Traditional and Simplified Chinese | `src/content/` |
 | Colours, the glass, the metal | `src/app/globals.css` |
 | A section of the page | `src/components/site/` |
-| Domain and repository links | `src/lib/site.ts` |
+| Domain, addresses and repository links | `src/lib/site.ts` |
 
 The version, size and download link come from the latest GitHub release when the site is built (`src/lib/release.ts`).
 If GitHub can't be reached, the values written there are used.
 
-A first visit to `/` from a browser set to Chinese goes to `/zh-tw` or `/zh-cn`. Choosing a language in the menu
+A first visit to `/finaltools/` from a browser set to Chinese goes to the Chinese page. Choosing a language in the menu
 overrides that.
 
 ## Publishing

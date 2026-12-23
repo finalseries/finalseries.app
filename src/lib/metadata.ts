@@ -1,13 +1,13 @@
 import type { Metadata, Viewport } from "next";
 import type { Content } from "@/content/types";
-import { LOCALES, SITE_URL } from "./site";
+import { BASE, LOCALES, SITE_URL } from "./site";
 
 export const viewport: Viewport = { themeColor: "#07080a", colorScheme: "dark" };
 
 export function siteMetadata(content: Content): Metadata {
   const here = LOCALES.find((l) => l.id === content.locale)!;
   const { title, description } = content.meta;
-  const image = `/og${here.path === "/" ? "" : here.path.replace("/", "-")}.png`;
+  const image = `/og${here.id === "en" ? "" : `-${here.id.toLowerCase()}`}.png`;
   return {
     metadataBase: new URL(SITE_URL),
     title,
@@ -17,7 +17,7 @@ export function siteMetadata(content: Content): Metadata {
       canonical: here.path,
       languages: {
         ...Object.fromEntries(LOCALES.map((l) => [l.id, l.path])),
-        "x-default": "/",
+        "x-default": BASE,
       },
     },
     openGraph: {
