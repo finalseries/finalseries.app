@@ -125,6 +125,6 @@ export const en: Content = {
       { q: "Is it finished?", a: "No. FinalTools is new and changes quickly, so expect rough edges. If something breaks, please open an issue on GitHub." },
     ],
   },
-  cta: { title: ["Give your Start menu", "the day off."], lead: "Free, under MIT or Apache-2.0." },
-  footer: { license: "MIT or Apache-2.0", issues: "Report a bug", releases: "Releases", pluginsRepo: "Plug-ins" },
+  cta: { title: ["Give your Start menu", "the day off."], lead: "Free, under Apache-2.0." },
+  footer: { license: "Apache-2.0", issues: "Report a bug", releases: "Releases", pluginsRepo: "Plug-ins" },
 };

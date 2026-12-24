@@ -120,6 +120,6 @@ export const zhCN: Content = {
       { q: "它已经完成了吗？", a: "还没有。FinalTools 很新，变化也快，难免有不顺的地方。遇到问题，欢迎到 GitHub 反馈。" },
     ],
   },
-  cta: { title: ["让开始菜单", "放个假。"], lead: "免费，采用 MIT 或 Apache-2.0 许可证。" },
-  footer: { license: "MIT 或 Apache-2.0", issues: "反馈问题", releases: "所有版本", pluginsRepo: "插件" },
+  cta: { title: ["让开始菜单", "放个假。"], lead: "免费，采用 Apache-2.0 许可证。" },
+  footer: { license: "Apache-2.0", issues: "反馈问题", releases: "所有版本", pluginsRepo: "插件" },
 };

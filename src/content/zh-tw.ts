@@ -120,6 +120,6 @@ export const zhTW: Content = {
       { q: "它已經完成了嗎？", a: "還沒有。FinalTools 很新，變動也快，難免有不順的地方。遇到問題，歡迎到 GitHub 回報。" },
     ],
   },
-  cta: { title: ["讓開始功能表", "放個假。"], lead: "免費，採用 MIT 或 Apache-2.0 授權。" },
-  footer: { license: "MIT 或 Apache-2.0", issues: "回報問題", releases: "所有版本", pluginsRepo: "外掛" },
+  cta: { title: ["讓開始功能表", "放個假。"], lead: "免費，採用 Apache-2.0 授權。" },
+  footer: { license: "Apache-2.0", issues: "回報問題", releases: "所有版本", pluginsRepo: "外掛" },
 };
