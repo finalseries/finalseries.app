@@ -4,7 +4,7 @@ export const zhTW: Content = {
   locale: "zh-TW",
   meta: {
     title: "FinalTools | 電腦裡的一切，按幾下就到",
-    description: "小巧的 Windows 原生工具：啟動器、剪貼簿歷史、截圖和沙盒外掛。用 Rust 寫成，免費開源。",
+    description: "小巧的 Windows 原生工具：啟動器、剪貼簿歷史、截圖和外掛。用 Rust 寫成，免費開源。",
   },
   nav: { features: "功能", plugins: "外掛", faq: "常見問題", language: "語言", menu: "主選單" },
   download: "下載 Windows 版",
@@ -79,8 +79,8 @@ export const zhTW: Content = {
     alt: "截圖過程示範：自動找到方框、畫上箭頭、用馬賽克蓋住金鑰，最後把圖片釘在螢幕上",
   },
   plugins: {
-    title: ["外掛只待在", "自己的盒子裡。"],
-    lead: "每個外掛都在 WebAssembly 沙盒裡執行。它只能讀你交給它的檔案，只能連到它列出的網域。",
+    title: ["需要什麼，", "再裝什麼。"],
+    lead: "外掛來自開源的商店，經過審核和簽署。每個外掛都是以你的身分執行的程式，可以存取你的檔案、網路和其他程式，請只安裝你信任的外掛。",
     panel: {
       name: "TinyImg",
       heading: "壓縮圖片",
@@ -91,12 +91,10 @@ export const zhTW: Content = {
       done: "已存到原檔旁邊",
       again: "再試一次",
     },
-    files: "檔案",
-    filesValue: "只有你交給它的",
-    hosts: "可連線到",
+    network: "連網",
     list: [
-      { name: "TinyImg", body: "在你的電腦上壓縮 PNG、JPG 和 WebP。填入自己的 Tinify 金鑰才會連網。", hosts: ["api.tinify.com"] },
-      { name: "AI 生圖", body: "打一句話，一次最多生成 8 張圖。用你自己的 ChatGPT 訂閱或 OpenAI 金鑰。", hosts: ["api.openai.com", "auth.openai.com", "chatgpt.com"] },
+      { name: "TinyImg", body: "在你的電腦上壓縮 PNG、JPG 和 WebP。", network: "只在填入自己的 Tinify 金鑰後" },
+      { name: "AI 生圖", body: "打一句話，生成一張圖。用你自己的 ChatGPT 訂閱、OpenAI 金鑰或 Gemini 金鑰。", network: "連到你選的服務：OpenAI 或 Google" },
     ],
     store: "看看外掛商店",
   },
@@ -107,7 +105,7 @@ export const zhTW: Content = {
     you: "你的電腦",
     updates: { name: "更新", when: "啟動時，以及每六小時" },
     storeLink: { name: "外掛商店", when: "只在你使用時" },
-    note: "你安裝的外掛也可以連網，但只能連到它列出的網域，安裝前就看得到。",
+    note: "你安裝的外掛是獨立的程式，可以自行連到任何地方，不受這兩個開關控制。",
   },
   faq: {
     title: "安裝之前",

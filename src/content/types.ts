@@ -80,10 +80,8 @@ export type Content = {
       done: string;
       again: string;
     };
-    files: string;
-    filesValue: string;
-    hosts: string;
-    list: { name: string; body: string; hosts: string[] }[];
+    network: string;
+    list: { name: string; body: string; network: string }[];
     store: string;
   };
   privacy: {

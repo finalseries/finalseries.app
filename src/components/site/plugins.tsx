@@ -6,7 +6,6 @@ import { AnimatePresence, motion } from "motion/react";
 import type { Content } from "@/content/types";
 import { PLUGINS_REPO } from "@/lib/site";
 import { cn } from "@/lib/utils";
-import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { ButtonLink } from "./button-link";
 import { Headline, Reveal, SPRING } from "./motion";
@@ -22,7 +21,7 @@ export function Plugins({ content }: { content: Content }) {
       </Reveal>
       <div className="mt-14 grid gap-12 lg:mt-20 lg:grid-cols-[minmax(0,1.25fr)_minmax(0,1fr)] lg:gap-16">
         <Reveal>
-          <Sandbox t={t.panel} />
+          <PanelDemo t={t.panel} />
         </Reveal>
         <div>
           <ul>
@@ -32,16 +31,8 @@ export function Plugins({ content }: { content: Content }) {
                   <h3 className="text-2xl font-semibold tracking-tight">{plugin.name}</h3>
                   <p className="mt-2 leading-relaxed text-pretty text-muted-foreground">{plugin.body}</p>
                   <dl className="mt-5 grid grid-cols-[auto_1fr] items-baseline gap-x-6 gap-y-3 text-sm">
-                    <dt className="text-muted-foreground">{t.files}</dt>
-                    <dd>{t.filesValue}</dd>
-                    <dt className="text-muted-foreground">{t.hosts}</dt>
-                    <dd className="flex flex-wrap gap-1.5">
-                      {plugin.hosts.map((host) => (
-                        <Badge key={host} variant="secondary" className="h-6 px-2.5 font-mono text-xs font-normal">
-                          {host}
-                        </Badge>
-                      ))}
-                    </dd>
+                    <dt className="text-muted-foreground">{t.network}</dt>
+                    <dd>{plugin.network}</dd>
                   </dl>
                 </Reveal>
               </li>
@@ -60,7 +51,7 @@ export function Plugins({ content }: { content: Content }) {
 type Stage = "idle" | "over" | "working" | "done";
 
 /** A panel with one picture to hand over: drag it into the box, or press it. */
-function Sandbox({ t }: { t: Content["plugins"]["panel"] }) {
+function PanelDemo({ t }: { t: Content["plugins"]["panel"] }) {
   const zone = useRef<HTMLDivElement>(null);
   const dragged = useRef(false);
   const [stage, setStage] = useState<Stage>("idle");

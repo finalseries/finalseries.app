@@ -5,7 +5,7 @@ export const en: Content = {
   meta: {
     title: "FinalTools | Everything on your PC, a few keys away",
     description:
-      "A small, native Windows app with a launcher, clipboard history, screenshots and sandboxed plug-ins. Written in Rust, free and open source.",
+      "A small, native Windows app with a launcher, clipboard history, screenshots and plug-ins. Written in Rust, free and open source.",
   },
   nav: { features: "Features", plugins: "Plug-ins", faq: "FAQ", language: "Language", menu: "Main" },
   download: "Download for Windows",
@@ -84,8 +84,8 @@ export const en: Content = {
     alt: "A screenshot being taken: a box is found, an arrow is drawn, a token is covered with mosaic, and the picture is pinned on screen",
   },
   plugins: {
-    title: ["Plug-ins that stay", "in their box."],
-    lead: "Each plug-in runs in a WebAssembly sandbox. It can read the files you hand it and reach the hosts it lists. Nothing else.",
+    title: ["Add only", "what you need."],
+    lead: "Plug-ins come from an open-source store that is reviewed and signed. Each one is a program that runs as you and can reach your files, your network and your other programs, so install only the ones you trust.",
     panel: {
       name: "TinyImg",
       heading: "Compress images",
@@ -96,12 +96,10 @@ export const en: Content = {
       done: "Saved next to the original",
       again: "Try again",
     },
-    files: "Files",
-    filesValue: "Only what you hand it",
-    hosts: "Can connect to",
+    network: "Goes online",
     list: [
-      { name: "TinyImg", body: "Makes PNG, JPG and WebP files smaller, on your PC. It goes online only if you add your own Tinify key.", hosts: ["api.tinify.com"] },
-      { name: "AI images", body: "Turns a sentence into up to 8 pictures, with your own ChatGPT plan or OpenAI key.", hosts: ["api.openai.com", "auth.openai.com", "chatgpt.com"] },
+      { name: "TinyImg", body: "Makes PNG, JPG and WebP files smaller, on your PC.", network: "Only if you add your own Tinify key" },
+      { name: "AI images", body: "Turns a sentence into a picture, with your own ChatGPT plan, OpenAI key or Gemini key.", network: "To the service you choose, OpenAI or Google" },
     ],
     store: "See the plug-in store",
   },
@@ -112,7 +110,7 @@ export const en: Content = {
     you: "Your PC",
     updates: { name: "Updates", when: "At start and every six hours" },
     storeLink: { name: "Plug-in store", when: "Only when you use it" },
-    note: "A plug-in you install can also connect, but only to the hosts it lists. You see them before you install it.",
+    note: "A plug-in you install is a program of its own. It can connect wherever it wants, and these switches don't stop it.",
   },
   faq: {
     title: "Before you install",
