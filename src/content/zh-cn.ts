@@ -4,7 +4,7 @@ export const zhCN: Content = {
   locale: "zh-CN",
   meta: {
     title: "FinalTools | 电脑里的一切，按几下就到",
-    description: "小巧的 Windows 原生工具：启动器、剪贴板历史、截图和沙盒插件。用 Rust 编写，免费开源。",
+    description: "小巧的 Windows 原生工具：启动器、剪贴板历史、截图和插件。用 Rust 编写，免费开源。",
   },
   nav: { features: "功能", plugins: "插件", faq: "常见问题", language: "语言", menu: "主菜单" },
   download: "下载 Windows 版",
@@ -79,8 +79,8 @@ export const zhCN: Content = {
     alt: "截图过程演示：自动找到方框、画上箭头、用马赛克盖住密钥，最后把图片贴在屏幕上",
   },
   plugins: {
-    title: ["插件只待在", "自己的盒子里。"],
-    lead: "每个插件都在 WebAssembly 沙盒里运行。它只能读取你交给它的文件，只能连接它列出的域名。",
+    title: ["需要什么，", "再装什么。"],
+    lead: "插件来自开源的商店，经过审核和签名。每个插件都是以你的身份运行的程序，可以访问你的文件、网络和其他程序，请只安装你信任的插件。",
     panel: {
       name: "TinyImg",
       heading: "压缩图片",
@@ -91,12 +91,10 @@ export const zhCN: Content = {
       done: "已保存到原文件旁边",
       again: "再试一次",
     },
-    files: "文件",
-    filesValue: "只有你交给它的",
-    hosts: "可连接到",
+    network: "联网",
     list: [
-      { name: "TinyImg", body: "在你的电脑上压缩 PNG、JPG 和 WebP。填入自己的 Tinify 密钥才会联网。", hosts: ["api.tinify.com"] },
-      { name: "AI 生图", body: "打一句话，一次最多生成 8 张图。用你自己的 ChatGPT 订阅或 OpenAI 密钥。", hosts: ["api.openai.com", "auth.openai.com", "chatgpt.com"] },
+      { name: "TinyImg", body: "在你的电脑上压缩 PNG、JPG 和 WebP。", network: "仅在填入自己的 Tinify 密钥后" },
+      { name: "AI 生图", body: "打一句话，生成一张图。用你自己的 ChatGPT 订阅、OpenAI 密钥或 Gemini 密钥。", network: "连接你选的服务：OpenAI 或 Google" },
     ],
     store: "看看插件商店",
   },
@@ -107,7 +105,7 @@ export const zhCN: Content = {
     you: "你的电脑",
     updates: { name: "更新", when: "启动时，以及每六小时" },
     storeLink: { name: "插件商店", when: "只在你使用时" },
-    note: "你安装的插件也可以联网，但只能连接它列出的域名，安装前就能看到。",
+    note: "你安装的插件是独立的程序，可以自行连接任何地方，不受这两个开关控制。",
   },
   faq: {
     title: "安装之前",
@@ -120,6 +118,6 @@ export const zhCN: Content = {
       { q: "它已经完成了吗？", a: "还没有。FinalTools 很新，变化也快，难免有不顺的地方。遇到问题，欢迎到 GitHub 反馈。" },
     ],
   },
-  cta: { title: ["让开始菜单", "放个假。"], lead: "免费，采用 MIT 或 Apache-2.0 许可证。" },
-  footer: { license: "MIT 或 Apache-2.0", issues: "反馈问题", releases: "所有版本", pluginsRepo: "插件" },
+  cta: { title: ["让开始菜单", "放个假。"], lead: "免费，采用 Apache-2.0 许可证。" },
+  footer: { license: "Apache-2.0", issues: "反馈问题", releases: "所有版本", pluginsRepo: "插件" },
 };
